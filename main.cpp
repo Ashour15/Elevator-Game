@@ -1,5 +1,11 @@
+#ifdef __APPLE__
+#define GL_SILENCE_DEPRECATION
+#include<GLUT/glut.h>
+#else
 #include<GL/glut.h>
+#endif
 #include<stdio.h>
+#include<stdlib.h>
 #include<string.h>
 #include<math.h>
 #include<time.h>
